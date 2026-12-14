@@ -5,3 +5,7 @@ server/uploads/*
 .env
 .DS_Store
 npm-debug.log*
+dist/
+build/
+.env.*
+!.env.example
